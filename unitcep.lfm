@@ -1,0 +1,92 @@
+object Form1: TForm1
+  Left = 1208
+  Height = 376
+  Top = 387
+  Width = 512
+  Caption = 'Consulta CEP - Pedro Garibaldi'
+  ClientHeight = 376
+  ClientWidth = 512
+  LCLVersion = '3.0.0.3'
+  object lblCEP: TLabel
+    Left = 18
+    Height = 18
+    Top = 28
+    Width = 85
+    Caption = 'Digite o CEP:'
+  end
+  object edtCEP: TEdit
+    Left = 112
+    Height = 35
+    Top = 11
+    Width = 210
+    Anchors = [akTop, akLeft, akRight]
+    TabOrder = 0
+  end
+  object btnBuscar: TButton
+    Left = 18
+    Height = 32
+    Top = 64
+    Width = 174
+    Caption = 'Pesquisar endereço'
+    TabOrder = 1
+    OnClick = btnBuscarClick
+  end
+  object gbResultado: TGroupBox
+    Left = 18
+    Height = 184
+    Top = 152
+    Width = 478
+    Caption = 'Endereço Encontrado'
+    ClientHeight = 165
+    ClientWidth = 476
+    TabOrder = 2
+    object lblRua: TLabel
+      Left = 8
+      Height = 18
+      Top = 130
+      Width = 83
+      Caption = 'Logradouro:'
+    end
+    object edtLogradouro: TEdit
+      Left = 104
+      Height = 35
+      Top = 113
+      Width = 360
+      Anchors = [akTop, akLeft, akRight]
+      ReadOnly = True
+      TabOrder = 0
+    end
+    object lblBairro: TLabel
+      Left = 8
+      Height = 18
+      Top = 81
+      Width = 46
+      Caption = 'Bairro:'
+    end
+    object edtBairro: TEdit
+      Left = 72
+      Height = 35
+      Top = 64
+      Width = 392
+      Anchors = [akTop, akLeft, akRight]
+      ReadOnly = True
+      TabOrder = 1
+    end
+    object lblCidade: TLabel
+      Left = 8
+      Height = 18
+      Top = 32
+      Width = 74
+      Caption = 'Cidade/UF:'
+    end
+    object edtCidade: TEdit
+      Left = 91
+      Height = 35
+      Top = 15
+      Width = 373
+      Anchors = [akTop, akLeft, akRight]
+      ReadOnly = True
+      TabOrder = 2
+    end
+  end
+end
